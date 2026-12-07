@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Camilo Cadena · Portafolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: seguro, cercano, profesional; un tecnólogo que ofrece servicios reales a negocios pequeños.
+   IDEA: un tablero de obra de software: planos, tarjetas de servicio y una app en el teléfono.
+   PICTURE: escena con teléfono (la app veterinaria) sobre una ventana de código y un plano.
+   COLOUR and TYPE: piedra #e7e4df, tinta negra, ladrillo #c8371e, paneles blancos; noche #171513. Schibsted Grotesk.
+   LAYOUT: héroe a lo ancho con escena; bandas completas; servicios con filtro; contacto al final. */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#efebe6);--mute:light-dark(#5a554f,#aaa39b);--panel:light-dark(#fff,#221f1c);--line:light-dark(#cfc9c1,#3a3531);--acc:#c8371e;--acc2:light-dark(#1d1b19,#efebe6);--soft:light-dark(#f4f1ec,#1d1a18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 .4em}h2{font-size:clamp(28px,4vw,42px);font-weight:800}h3{font-size:20px}
+p{max-width:68ch}a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font:700 16px "Schibsted Grotesk",sans-serif;text-decoration:none;border:2px solid var(--acc2);background:transparent;color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}.btn:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.note{font-size:13px;color:var(--mute)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);max-width:none}
+nav .logo{font-weight:800;font-size:18px;text-decoration:none;white-space:nowrap}nav .logo b{color:var(--acc)}
+nav .links{display:flex;gap:4px;overflow-x:auto;margin-left:auto}nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px}
+nav .links a:hover{background:var(--panel)}
+</style>
+<nav><div class="wrap"><a class="logo" href="#inicio">JC<b>.</b>dev</a>
+<div class="links"><a href="#perfil">Perfil</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#comunidad">Comunidad</a><a href="#contacto">Contacto</a></div></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,6vw,64px);font-weight:800;letter-spacing:-.02em}
+.hero .tag{display:inline-block;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:18px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.scene{width:100%;aspect-ratio:1.15}
+.scene svg{width:100%;height:100%;display:block}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+</style>
+<header class="band" id="inicio"><div class="wrap hero">
+<div>
+<span class="tag">Tecnólogo en Desarrollo de Software · UNAD · Bogotá</span>
+<h1>Juan Camilo Cadena Lozano</h1>
+<p class="lead">Convierto procesos de negocios pequeños en aplicaciones móviles y sitios web sencillos de usar. Uno lo técnico con algo que aprendí en años de servicio al cliente y liderazgo de equipos: escuchar primero y construir después.</p>
+<div class="cta"><a class="btn pri" href="#servicios">Ver servicios</a><a class="btn" data-app href="#proyectos">Probar la app veterinaria</a></div>
+</div>
+<div class="scene" aria-label="Ilustración: teléfono con una app veterinaria sobre una ventana de código">
+<svg viewBox="0 0 460 400" role="img">
+<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2623"/><stop offset="1" stop-color="#141210"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0533a"/><stop offset="1" stop-color="#a82a15"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="currentColor" stroke-opacity=".12"/></pattern></defs>
+<rect x="10" y="40" width="420" height="320" rx="18" fill="url(#grid)" style="color:var(--ink)"/>
+<ellipse cx="230" cy="372" rx="190" ry="14" fill="#000" opacity=".12"/>
+<g transform="translate(24 70)"><rect width="300" height="220" rx="14" fill="url(#g1)"/><rect width="300" height="30" rx="14" fill="#34302c"/><rect y="16" width="300" height="14" fill="#34302c"/>
+<circle cx="18" cy="15" r="5" fill="#c8371e"/><circle cx="34" cy="15" r="5" fill="#e3a33b"/><circle cx="50" cy="15" r="5" fill="#6aa66a"/>
+<g font-family="monospace" font-size="12"><text x="18" y="58" fill="#e0533a">cuando</text><text x="70" y="58" fill="#efebe6">btnAgendar.Clic</text>
+<text x="32" y="82" fill="#e3a33b">llamar</text><text x="84" y="82" fill="#efebe6">TinyDB.Guardar</text>
+<text x="32" y="106" fill="#9cc29c">mascota</text><text x="94" y="106" fill="#efebe6">= txtNombre.Texto</text>
+<text x="32" y="130" fill="#9cc29c">fecha</text><text x="80" y="130" fill="#efebe6">= selFecha.Valor</text>
+<text x="32" y="154" fill="#e3a33b">mostrar</text><text x="92" y="154" fill="#efebe6">"Cita agendada"</text></g>
+<rect x="18" y="176" width="140" height="8" rx="4" fill="#efebe6" opacity=".15"/><rect x="18" y="192" width="90" height="8" rx="4" fill="#efebe6" opacity=".15"/></g>
+<g transform="translate(262 46)"><rect x="6" y="8" width="160" height="310" rx="28" fill="#000" opacity=".18"/><rect width="160" height="310" rx="28" fill="#141210"/><rect x="9" y="9" width="142" height="292" rx="21" fill="#fff"/>
+<rect x="9" y="9" width="142" height="78" rx="21" fill="url(#g2)"/><rect x="9" y="60" width="142" height="27" fill="url(#g2)"/>
+<text x="24" y="44" font-size="13" font-weight="700" fill="#fff" font-family="Schibsted Grotesk,sans-serif">Merlin &amp; Sabrina</text><text x="24" y="62" font-size="10" fill="#fff" opacity=".85" font-family="Schibsted Grotesk,sans-serif">Clínica veterinaria</text>
+<g font-family="Schibsted Grotesk,sans-serif" font-size="11"><rect x="22" y="102" width="116" height="40" rx="10" fill="#f4f1ec"/><circle cx="40" cy="122" r="9" fill="#c8371e" opacity=".2"/><text x="56" y="126" fill="#141210">Agendar cita</text>
+<rect x="22" y="150" width="116" height="40" rx="10" fill="#f4f1ec"/><circle cx="40" cy="170" r="9" fill="#c8371e" opacity=".2"/><text x="56" y="174" fill="#141210">Mis mascotas</text>
+<rect x="22" y="198" width="116" height="40" rx="10" fill="#f4f1ec"/><circle cx="40" cy="218" r="9" fill="#c8371e" opacity=".2"/><text x="56" y="222" fill="#141210">Vacunas</text>
+<rect x="22" y="252" width="116" height="34" rx="17" fill="#141210"/><text x="80" y="273" fill="#fff" text-anchor="middle" font-weight="700">Confirmar</text></g>
+<rect x="58" y="16" width="44" height="6" rx="3" fill="#141210"/></g>
+</svg></div>
+</div></header>
+
+<style>
+.alt{background:var(--panel)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:22px}
+.alt .card{background:var(--bg)}
+.card h3{display:flex;gap:10px;align-items:center}.ic{width:34px;height:34px;flex:none;border-radius:10px;background:var(--acc);display:grid;place-items:center}
+.ic svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+ul.clean{list-style:none;padding:0;margin:0}ul.clean li{padding:10px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pill{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}.pill.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+</style>
+<section class="band alt" id="perfil"><div class="wrap">
+<h2>Presentación</h2>
+<p class="lead">Soy estudiante de Tecnología en Desarrollo de Software en la Universidad Nacional Abierta y a Distancia (UNAD). Diseño y construyo aplicaciones móviles con App Inventor, páginas web y material digital para pequeñas empresas y emprendimientos. Mi experiencia como supervisor en atención y retención de clientes me enseñó a entender lo que el usuario realmente necesita antes de escribir la primera línea de código.</p>
+<div class="grid2" style="margin-top:26px">
+<div class="card"><h3><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span>Objetivos</h3>
+<p><b>General:</b> ofrecer soluciones de software sencillas, funcionales y de bajo costo que ayuden a pequeñas empresas a organizar y dar a conocer sus procesos.</p>
+<ul><li>Desarrollar apps móviles y sitios web centrados en el usuario.</li><li>Aplicar el ciclo de vida del software en cada proyecto: análisis, diseño, desarrollo, pruebas y entrega.</li><li>Fortalecer mi perfil con certificaciones en nube y programación.</li></ul></div>
+<div class="card"><h3><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V6l8-3 8 3v14"/><path d="M9 20v-6h6v6"/></svg></span>Misión</h3>
+<p>Acompañar a emprendedores y pequeñas empresas de Bogotá en su transformación digital, con aplicaciones y sitios web claros, útiles y fáciles de mantener, construidos escuchando a quienes los van a usar.</p></div>
+<div class="card"><h3><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>Visión</h3>
+<p>En 2030 ser reconocido como un desarrollador de software confiable, con experiencia en desarrollo móvil, web y en la nube, trabajando en una gran empresa de tecnología y apoyando la digitalización de negocios familiares como Macrislo.</p></div>
+</div></div></section>
+
+<section class="band" id="credenciales"><div class="wrap">
+<div class="grid2">
+<div class="card"><h3><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg></span>Certificaciones y formación</h3>
+<ul class="clean">
+<li>Tecnología en Desarrollo de Software · UNAD <span class="pill on">En curso</span></li>
+<li>Oracle Cloud Infrastructure Foundations Associate <span class="pill">En preparación</span></li>
+<li>Oracle Java Foundations (ruta de aprendizaje) <span class="pill">En preparación</span></li>
+</ul></div>
+<div class="card"><h3><span class="ic"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="17" cy="9" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5"/></svg></span>Comunidades</h3>
+<ul class="clean">
+<li>Comunidad académica UNAD · ECBTI <span class="pill">Estudiante</span></li>
+<li>Oracle MyLearn <span class="pill">Aprendiz</span></li>
+<li>Comunidad MIT App Inventor <span class="pill">Desarrollador</span></li>
+<li>GitHub <span class="pill">Miembro</span></li>
+</ul></div>
+<div class="card"><h3><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3"/></svg></span>Clientes</h3>
+<ul class="clean">
+<li>Macrislo · suéteres de lana tejidos a máquina <span class="pill">Empresa familiar</span></li>
+<li>Veterinaria Merlin &amp; Sabrina <span class="pill">Caso académico</span></li>
+</ul></div>
+<div class="card"><h3><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h13l5 5v6H3z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>Proveedores</h3>
+<ul class="clean">
+<li>MIT App Inventor <span class="pill">Desarrollo móvil</span></li>
+<li>GitHub <span class="pill">Código y publicación</span></li>
+<li>Google Firebase <span class="pill">Datos en la nube</span></li>
+</ul></div>
+</div></div></section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 24px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--acc2);background:transparent;color:var(--ink);font:600 15px "Schibsted Grotesk",sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--acc2);color:var(--bg)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.s{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .2s}
+.s:hover{transform:translateY(-3px)}.s p{margin:0;color:var(--mute)}.s .btn{margin-top:auto;align-self:flex-start}
+.s.star{border:2px solid var(--acc)}
+</style>
+<section class="band alt" id="servicios"><div class="wrap">
+<h2>Servicios</h2>
+<p class="lead">Lo que ofrezco hoy y lo que estoy preparando para ofrecer pronto.</p>
+<div class="tabs" role="group" aria-label="Filtrar servicios"><button data-f="todos" aria-pressed="true">Todos</button><button data-f="vigente" aria-pressed="false">Vigentes</button><button data-f="desarrollo" aria-pressed="false">En desarrollo</button></div>
+<div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.p{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.p .top{height:110px;background:var(--acc);display:flex;align-items:flex-end;padding:16px 20px;color:#fff;font-weight:800;font-size:22px}
+.p:nth-child(2) .top{background:#2b2724}.p:nth-child(3) .top{background:#8a7a68}
+.p .body{padding:20px}.p details{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.p summary{cursor:pointer;font-weight:700;min-height:32px}
+</style>
+<section class="band" id="proyectos"><div class="wrap">
+<h2>Proyectos</h2>
+<div class="proj">
+<article class="p"><div class="top">App veterinaria Merlin &amp; Sabrina</div><div class="body">
+<p>Aplicación móvil construida en MIT App Inventor para que los dueños de mascotas registren a sus animales, agenden citas y consulten el esquema de vacunación, sin llamadas ni filas.</p>
+<a class="btn pri" data-app href="#proyectos">Abrir la aplicación</a>
+<details><summary>Cómo se construyó</summary><p>Se siguió el ciclo de vida del software: análisis del problema de la veterinaria, diseño de pantallas y diagramas, desarrollo por bloques en App Inventor con almacenamiento local, y pruebas con usuarios.</p></details></div></article>
+<article class="p"><div class="top">Portafolio comercial Macrislo</div><div class="body">
+<p>Presentación de marca y catálogo para Macrislo, empresa familiar de suéteres de lana: identidad visual a partir del logo, galería de productos, materiales y proceso de pedido.</p>
+<span class="pill on">Entregado</span></div></article>
+<article class="p"><div class="top">Sitio web y app de gestión Macrislo</div><div class="body">
+<p>Página web para dar a conocer los productos y una aplicación de gestión interna para pedidos e inventario de la producción.</p>
+<span class="pill">En desarrollo</span></div></article>
+</div></div></section>
+
+<style>
+.comm{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}
+.video{aspect-ratio:16/9;border-radius:18px;background:#141210;color:#efebe6;display:grid;place-items:center;text-align:center;padding:20px;text-decoration:none;position:relative;overflow:hidden}
+.video .play{width:72px;height:72px;border-radius:50%;background:var(--acc);display:grid;place-items:center;margin:0 auto 12px}
+.quote{background:var(--bg);border-radius:18px;padding:24px;border:1px solid var(--line)}
+.quote blockquote{margin:0;font-size:19px;line-height:1.5}.quote cite{display:block;margin-top:12px;font-style:normal;color:var(--mute)}
+.stars{color:var(--acc);font-size:20px;letter-spacing:2px}
+@media(max-width:820px){.comm{grid-template-columns:1fr}}
+</style>
+<section class="band alt" id="comunidad"><div class="wrap">
+<h2>Presentación de la app a la comunidad</h2>
+<p class="lead">Presenté la aplicación veterinaria a usuarios reales para que la probaran y me contaran qué tan fácil fue usarla.</p>
+<div class="comm">
+<a class="video" id="video" href="#comunidad"><div><div class="play"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div><b>Ver el video de la presentación</b><div class="note" style="color:#bdb5ac" id="vnote"></div></div></a>
+<div class="quote" id="testi"></div>
+</div></div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+form{display:grid;gap:12px}label{font-weight:600;font-size:15px}
+input,textarea,select{width:100%;font:16px "Schibsted Grotesk",sans-serif;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+textarea{min-height:120px;resize:vertical}
+.ok{display:none;background:var(--panel);border-left:4px solid var(--acc);padding:14px;border-radius:10px}
+.data li{border-top:1px solid var(--line);padding:12px 0;list-style:none}.data{padding:0;margin:0}
+footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+@media(max-width:820px){.contact{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contacto"><div class="wrap contact">
+<div><h2>¿Tienes un proceso que se puede digitalizar?</h2>
+<p class="lead">Cuéntame qué necesitas y te respondo con una propuesta.</p>
+<ul class="data" id="datos"></ul></div>
+<form id="f" novalidate>
+<label for="n">Nombre</label><input id="n" required autocomplete="name">
+<label for="t">Servicio de interés</label><select id="t"></select>
+<label for="m">Mensaje</label><textarea id="m" required></textarea>
+<button class="btn pri" type="submit">Preparar mensaje</button>
+<div class="ok" id="ok" role="status"></div>
+</form></div></section>
+<footer><div class="wrap">© 2026 Juan Camilo Cadena Lozano · Tecnología en Desarrollo de Software, UNAD · Bogotá, Colombia</div></footer>
+
+<script>
+{
+/* Datos editables del portafolio */
+const CONFIG={
+  app:"https://drive.google.com/file/d/1-mPQkqJVYcojN2-PRlQTzsnC_f9jo5qc/view?usp=sharing",
+  video:"https://youtu.be/OehZOInhnNk",
+  email:"EMAIL_AQUI",
+  telefono:"TELEFONO_AQUI",
+  testimonio:{texto:"Una aplicación intuitiva, completamente útil y fácil de manejar. Para agendar y manejar todo lo relacionado con mi mascota es perfecta: me ayuda a llevar el registro de todo, así no olvido nada y lo tengo todo a la mano.",autor:"María Cristina Lozano · usuaria de prueba"}
+};
+const real=v=>v&&!/_AQUI$/.test(v);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const S=[
+ {t:"Apps móviles para negocios",d:"Aplicaciones Android hechas con MIT App Inventor: citas, registros, catálogos y formularios.",e:"vigente",app:true},
+ {t:"Páginas web y landing pages",d:"Sitios de una o varias secciones para presentar tu negocio, adaptados al celular.",e:"vigente"},
+ {t:"Portafolios y catálogos digitales",d:"Presentaciones comerciales y catálogos con la identidad visual de tu marca.",e:"vigente"},
+ {t:"Apps de gestión interna",d:"Control de pedidos, inventario y producción conectados a una base de datos en la nube.",e:"desarrollo"},
+ {t:"Desarrollo con Java",d:"Programas de escritorio y lógica de negocio con programación orientada a objetos.",e:"desarrollo"},
+ {t:"Despliegue en la nube",d:"Publicación y mantenimiento de soluciones en servicios cloud como Oracle Cloud Infrastructure.",e:"desarrollo"}
+];
+const box=document.getElementById('svc');
+const draw=f=>{box.innerHTML=S.filter(s=>f==='todos'||s.e===f).map(s=>`<div class="s${s.app?' star':''}"><span class="pill${s.e==='vigente'?' on':''}">${s.e==='vigente'?'Vigente':'En desarrollo'}</span><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p>${s.app?'<a class="btn pri" data-app href="#proyectos">Ver app de ejemplo</a>':''}</div>`).join('');bindApp()};
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.f)}));
+
+function bindApp(){document.querySelectorAll('[data-app]').forEach(a=>{if(real(CONFIG.app)){a.href=CONFIG.app;a.target='_blank';a.rel='noopener'}})}
+draw('todos');
+
+const v=document.getElementById('video');
+if(real(CONFIG.video)){v.href=CONFIG.video;v.target='_blank';v.rel='noopener';document.getElementById('vnote').textContent='Se abre en una pestaña nueva'}
+else document.getElementById('vnote').textContent='Video en publicación';
+const T=document.getElementById('testi');
+T.innerHTML=real(CONFIG.testimonio.texto)
+ ?`<div class="stars" aria-hidden="true">★★★★★</div><blockquote>“${esc(CONFIG.testimonio.texto)}”</blockquote><cite>${esc(CONFIG.testimonio.autor)}</cite>`
+ :`<b>Comentario de realimentación</b><p class="note">El comentario del usuario sobre la usabilidad se publicará aquí.</p>`;
+
+const D=document.getElementById('datos');
+D.innerHTML=[['Ciudad','Bogotá, Colombia'],['Correo',real(CONFIG.email)?CONFIG.email:''],['Teléfono / WhatsApp',real(CONFIG.telefono)?CONFIG.telefono:'']].filter(r=>r[1]).map(r=>`<li><b>${r[0]}:</b> ${esc(r[1])}</li>`).join('');
+document.getElementById('t').innerHTML=S.map(s=>`<option>${esc(s.t)}</option>`).join('');
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();
+ const n=document.getElementById('n').value.trim(),m=document.getElementById('m').value.trim(),t=document.getElementById('t').value,ok=document.getElementById('ok');
+ ok.style.display='block';
+ if(!n||!m){ok.textContent='Escribe tu nombre y tu mensaje.';return}
+ const txt=`Hola Juan Camilo, soy ${n}. Me interesa: ${t}. ${m}`;
+ try{await navigator.clipboard.writeText(txt);ok.textContent='Mensaje copiado. Pégalo en un correo o WhatsApp'+(real(CONFIG.email)?' a '+CONFIG.email:'')+'.'}
+ catch(_){ok.textContent='Copia este mensaje: '+txt}
+});
+}
+</script>
+</body>
+</html>
